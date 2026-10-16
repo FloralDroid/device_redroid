@@ -29,5 +29,7 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
     hardware/floral/power/sepolicy/vendor \
     hardware/floral/radio/sepolicy/vendor \
     hardware/floral/sensors/sepolicy/vendor \
-    hardware/floral/wifi/sepolicy/vendor \
-    packages/services/FloralDevice/sepolicy/vendor
+    hardware/floral/wifi/sepolicy/vendor
+
+include packages/services/FloralDevice/sepolicy/BoardConfig.mk
+include hardware/floral/codec/sepolicy/BoardConfig.mk
