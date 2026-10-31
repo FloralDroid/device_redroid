@@ -25,6 +25,7 @@ model=Floral F12
 device=floral_f12
 product=floral_f12
 board=floral_f12
+hardware=floral
 soc_manufacturer=FloralDroid
 soc_model=Floral S12
 gpu_vendor=FloralDroid
@@ -64,9 +65,9 @@ thermal_skin_name=skin
 自己的 Floral 默认身份。
 
 `brand`、`manufacturer`、`model`、`device` 和 `product` 提供 Android 对外产品
-身份。`board` 通过 `ro.product.board` 提供 `Build.BOARD`。`soc_model` 同时提供
-`ro.soc.model` 和公开的 `ro.hardware`/`Build.HARDWARE`；系统启动脚本、ueventd
-和 legacy HAL 仍使用 `ro.boot.hardware` 选择实际容器平台。
+身份。`board` 通过 `ro.product.board` 提供 `Build.BOARD`。可选的 `hardware`
+提供公开的 `ro.hardware`/`Build.HARDWARE`；系统启动脚本、ueventd 和 legacy HAL
+仍使用 `ro.boot.hardware` 选择实际容器平台。
 
 `build_id`、`build_display`、`build_description`、`version_release` 和
 `security_patch` 分别提供公开的构建 ID、显示构建号、构建描述、Android 版本字符串
@@ -90,8 +91,7 @@ thermal_skin_name=skin
 实际提供的 Android API 和系统能力。
 
 `soc_manufacturer` 和 `soc_model` 通过 `ro.soc.manufacturer`、`ro.soc.model`
-提供 `Build.SOC_MANUFACTURER` 与 `Build.SOC_MODEL`；`soc_model` 还提供上述公开
-硬件身份。
+提供 `Build.SOC_MANUFACTURER` 与 `Build.SOC_MODEL`。
 
 `gpu_vendor` 和 `gpu_model` 仅用于显示。GLES 将它们报告为 `GL_VENDOR` 和
 `GL_RENDERER`，Vulkan 将 `gpu_model` 报告为 `deviceName`。它们不会选择渲染器、

@@ -6,6 +6,7 @@ model=PGEM10
 device=wukong
 product=wukong
 board=PGEM10
+hardware=qcom
 soc_manufacturer=Qualcomm
 soc_model=SM8550
 gpu_vendor=Qualcomm

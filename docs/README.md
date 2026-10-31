@@ -28,6 +28,7 @@ model=Floral F12
 device=floral_f12
 product=floral_f12
 board=floral_f12
+hardware=floral
 soc_manufacturer=FloralDroid
 soc_model=Floral S12
 gpu_vendor=FloralDroid
@@ -69,7 +70,7 @@ image values and each HAL uses its Floral defaults.
 
 `brand`, `manufacturer`, `model`, `device`, and `product` supply Android's
 public product identity. `board` supplies `Build.BOARD` through
-`ro.product.board`. `soc_model` supplies both `ro.soc.model` and the public
+`ro.product.board`. Optional `hardware` supplies the public
 `ro.hardware`/`Build.HARDWARE`; boot scripts, ueventd, and legacy HAL loading
 continue to use `ro.boot.hardware` for the actual container platform.
 
@@ -98,8 +99,7 @@ a coherent public identity without changing the Android APIs and system
 capabilities actually supplied by the image.
 
 `soc_manufacturer` and `soc_model` supply `Build.SOC_MANUFACTURER` and
-`Build.SOC_MODEL` through `ro.soc.manufacturer` and `ro.soc.model`;
-`soc_model` also supplies the public hardware identity described above.
+`Build.SOC_MODEL` through `ro.soc.manufacturer` and `ro.soc.model`.
 
 `gpu_vendor` and `gpu_model` are presentation strings only. GLES reports them
 as `GL_VENDOR` and `GL_RENDERER`; Vulkan reports `gpu_model` as `deviceName`.

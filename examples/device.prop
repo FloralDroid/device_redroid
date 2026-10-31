@@ -6,6 +6,7 @@ model=Floral F12
 device=floral_f12
 product=floral_f12
 board=floral_f12
+hardware=floral
 soc_manufacturer=FloralDroid
 soc_model=Floral S12
 gpu_vendor=FloralDroid
