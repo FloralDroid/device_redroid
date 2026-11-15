@@ -54,7 +54,7 @@ $(call inherit-product, hardware/floral/wifi/wifi.mk)
 # Floral capability-probed hardware video codecs
 $(call inherit-product, hardware/floral/codec/codec.mk)
 
-# Floral resource views: explicit none/lxcfs/lupine boot modes.
+# Floral resource views: explicit none/lxcfs boot modes.
 $(call inherit-product, system/floral/fuse/fuse.mk)
 
 # Floral vendor services are required by this product and declared through
