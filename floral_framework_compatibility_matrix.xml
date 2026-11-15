@@ -22,6 +22,10 @@
             <name>IAudioPcmSink</name>
             <instance>default</instance>
         </interface>
+        <interface>
+            <name>IAudioPcmSource</name>
+            <instance>default</instance>
+        </interface>
     </hal>
     <hal format="aidl" optional="false">
         <name>floral.device.display</name>
