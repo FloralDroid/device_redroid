@@ -16,7 +16,7 @@ DEVICE_MANIFEST_FILE += device/redroid/manifest.xml
 
 # Build the Mesa drivers used by ARM servers and development boards.
 BOARD_GPU_DRIVERS := kmsro swrast virgl radeonsi nouveau freedreno panfrost v3d vc4
-BOARD_MESA3D_VULKAN_DRIVERS := swrast
+BOARD_MESA3D_VULKAN_DRIVERS := swrast freedreno broadcom virtio
 
 BOARD_VENDOR_SEPOLICY_DIRS += \
     hardware/floral/location/sepolicy/vendor \
